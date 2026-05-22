@@ -1,0 +1,58 @@
+
+.grid-container {
+  background: #f7f9fc;
+  padding: 20px;
+  position: relative;
+}
+
+/* Grid layout */
+.layout {
+  background-image: linear-gradient(to right, rgba(0, 122, 255, 0.2) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(0, 122, 255, 0.2) 1px, transparent 1px);
+  background-size: 120px 100px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Panel styling */
+.panel {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+/* Drag handle */
+.drag-handle {
+  background: #007acc;
+  color: white;
+  padding: 8px;
+  cursor: grab;
+  border-radius: 5px 5px 0 0;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Hover effect when dragging */
+.hovered-panel {
+  border: 2px dashed #007acc;
+  background-color: rgba(0, 122, 255, 0.1);
+}
+
+/* Resizable handles */
+.react-resizable-handle {
+  background: rgba(0, 122, 255, 0.6);
+  width: 10px;
+  height: 10px;
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  cursor: se-resize;
+  border-radius: 50%;
+}
+@import "tailwindcss";
